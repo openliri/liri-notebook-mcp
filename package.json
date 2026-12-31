@@ -1,0 +1,26 @@
+{
+  "name": "liri-notebook-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.typecheck.json",
+    "test": "bun test",
+    "smoke": "bun run scripts/smoke-notebook-mcp.ts",
+    "smoke:http": "bun run scripts/smoke-mcp-http.ts"
+  },
+  "overrides": {
+    "@openliri/mcp-http": "file:./vendor/mcp-http.tgz"
+  },
+  "dependencies": {
+    "@openliri/mcp-http": "file:./vendor/mcp-http.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "bun-types": "1.4.0",
+    "typescript": "^5.6.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@openliri/notebook-mcp": "workspace:*"
+  }
+}

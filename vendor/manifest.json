@@ -1,0 +1,9 @@
+{
+  "version": "0.1.0",
+  "packages": {
+    "mcp-http.tgz": {
+      "file": "mcp-http.tgz",
+      "sha256": "4f2459fb1f739b79de8ad0101aaac79bd01109fc442c93399b8142e024c8272e"
+    }
+  }
+}
